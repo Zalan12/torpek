@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Törpegenyo</title>
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/app.css">
+    <script src="../assets/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <div class="container">
+    
+    <header>
+        <h1>Törpék</h1>
+    </header>
+    <main>
+        <table class="table table-hover table-striped">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Név</th>
+                    <th>Klán</th>
+                    <th>Nem</th>
+                    <th class="text-end">Súly</th>
+                    <th class="text-end">Magasság</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% results.forEach((item,index)=>{  %>
+                    <tr>
+                        <td><%= (index+1)  %>.</td>
+                        <td> <%= item.nev %></td>
+                        <td><%= item.klan %></td>
+                        <td><%= item.nem %></td>
+                        <td class="text-end"><%= item.suly %> kg</td>
+                        <td class="text-end"><%= item.magassag %> cm</td>
+                    </tr>
+              <%  }); %>
+            </tbody>
+            <tfoot>
+                <td colspan="6" class="text-center">Összesen <span><%=results.length%> </span> törpe</td>
+            </tfoot>
+        </table>
+    <footer>
+        Bajai SZC Türr István Technikum - 13.a szoftverfejlesző
+    </footer>
+    </div>
+
+   
+    
+</body>
+</html>
