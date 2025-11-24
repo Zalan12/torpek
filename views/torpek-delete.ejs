@@ -1,0 +1,11 @@
+<%- include('header') %>
+<h3>Törpe törlése</h3>
+<hr>
+<%- include('message');%>
+<p>Biztosan törlöd a kiválasztott törpét?</p>
+<form action="/delete/<%= id %>" method="post">
+
+  <input class="btn btn-danger" type="submit" name="torol" value="Törlés">
+  <a href="/" class="btn btn-secondary ms-1">Vissza</a>
+</form>
+<%- include('footer') %>
